@@ -1,0 +1,8 @@
+*.png binary
+*.cmd -text
+*.ps1 -text
+*.txt -text
+*.cs -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

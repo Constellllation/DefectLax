@@ -1,0 +1,12 @@
+/dist/
+/.vs/
+/.vscode/
+*.user
+*.log
+*.zip
+*.dll
+*.pdb
+*.cfg
+.env
+.DS_Store
+Thumbs.db
